@@ -37,6 +37,12 @@
    "series": "ARA"
   },
   {
+   "date": "2026-12-23",
+   "detail": "variação de +22.8% vs. 2026-12-22 (2.19 → 2.69); limite 20.0%",
+   "kind": "outlier_pct",
+   "series": "ARA"
+  },
+  {
    "date": "2026-11-10",
    "detail": "provedor revisou 1.945 → 1.955 (+0.51%); mantido o valor gravado",
    "kind": "revision",
@@ -169,6 +175,12 @@
    "series": "MEI"
   },
   {
+   "date": "2026-12-23",
+   "detail": "provedor revisou 0.292 → 0.285 (-2.40%); mantido o valor gravado",
+   "kind": "revision",
+   "series": "MEI"
+  },
+  {
    "date": "2026-11-10",
    "detail": "provedor revisou 0.061 → 0.062 (+1.64%); mantido o valor gravado",
    "kind": "revision",
@@ -235,6 +247,12 @@
    "series": "SGQ"
   },
   {
+   "date": "2026-12-23",
+   "detail": "provedor revisou 0.072 → 0.073 (+1.39%); mantido o valor gravado",
+   "kind": "revision",
+   "series": "SGQ"
+  },
+  {
    "date": "2026-11-10",
    "detail": "provedor revisou 3.34 → 3.36 (+0.60%); mantido o valor gravado",
    "kind": "revision",
@@ -291,6 +309,12 @@
   {
    "date": "2026-12-18",
    "detail": "provedor revisou 2.61 → 2.54 (-2.68%); mantido o valor gravado",
+   "kind": "revision",
+   "series": "VMM"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "provedor revisou 2.88 → 2.82 (-2.08%); mantido o valor gravado",
    "kind": "revision",
    "series": "VMM"
   }
@@ -432,7 +456,8 @@
     "2026-12-19": 0.646245,
     "2026-12-21": 0.64646,
     "2026-12-22": 0.649372,
-    "2026-12-23": 0.650406
+    "2026-12-23": 0.65053,
+    "2026-12-24": 0.651339
    },
    "monthly": {
     "ago/26": {
@@ -442,8 +467,8 @@
     },
     "dez/26": {
      "closed": false,
-     "mean": 0.653188,
-     "n_days": 20
+     "mean": 0.653106,
+     "n_days": 21
     },
     "jul/26": {
      "closed": true,
@@ -608,7 +633,8 @@
     "2026-12-19": 0.693385,
     "2026-12-21": 0.693399,
     "2026-12-22": 0.696185,
-    "2026-12-23": 0.696913
+    "2026-12-23": 0.697204,
+    "2026-12-24": 0.696515
    },
    "monthly": {
     "ago/26": {
@@ -618,8 +644,8 @@
     },
     "dez/26": {
      "closed": false,
-     "mean": 0.697358,
-     "n_days": 20
+     "mean": 0.697331,
+     "n_days": 21
     },
     "jul/26": {
      "closed": true,
@@ -1268,8 +1294,8 @@
     },
     "2026-12-22": {
      "close": 2.19,
-     "vol_usd": 76213.96,
-     "volume": 49988
+     "vol_usd": 76232.26,
+     "volume": 50000
     }
    },
    "frame": 0,
@@ -1952,9 +1978,14 @@
      "volume": 402424
     },
     "2026-12-23": {
-     "close": 2.26,
-     "vol_usd": 1756558.83,
-     "volume": 1195005
+     "close": 2.27,
+     "vol_usd": 2831424.62,
+     "volume": 1917396
+    },
+    "2026-12-24": {
+     "close": 2.355,
+     "vol_usd": 1010466.5,
+     "volume": 658755
     }
    },
    "frame": 1,
@@ -1967,8 +1998,8 @@
     },
     "dez/26": {
      "closed": false,
-     "mean": 2.210588,
-     "n_days": 17
+     "mean": 2.219167,
+     "n_days": 18
     },
     "jul/26": {
      "closed": true,
@@ -2635,6 +2666,11 @@
      "close": 0.292,
      "vol_usd": 6729067.46,
      "volume": 35431333
+    },
+    "2026-12-24": {
+     "close": 0.277,
+     "vol_usd": 2269371.47,
+     "volume": 12578207
     }
    },
    "frame": 2,
@@ -2647,8 +2683,8 @@
     },
     "dez/26": {
      "closed": false,
-     "mean": 0.252471,
-     "n_days": 17
+     "mean": 0.253833,
+     "n_days": 18
     },
     "jul/26": {
      "closed": true,
@@ -3320,6 +3356,11 @@
      "close": 0.072,
      "vol_usd": 479949.85,
      "volume": 10248937
+    },
+    "2026-12-24": {
+     "close": 0.071,
+     "vol_usd": 310638.02,
+     "volume": 6717214
     }
    },
    "frame": 3,
@@ -3332,8 +3373,8 @@
     },
     "dez/26": {
      "closed": false,
-     "mean": 0.067176,
-     "n_days": 17
+     "mean": 0.067389,
+     "n_days": 18
     },
     "jul/26": {
      "closed": true,
@@ -4005,6 +4046,11 @@
      "close": 2.88,
      "vol_usd": 1491190.73,
      "volume": 796079
+    },
+    "2026-12-24": {
+     "close": 2.91,
+     "vol_usd": 598780.39,
+     "volume": 315913
     }
    },
    "frame": 4,
@@ -4017,8 +4063,8 @@
     },
     "dez/26": {
      "closed": false,
-     "mean": 2.674118,
-     "n_days": 17
+     "mean": 2.687222,
+     "n_days": 18
     },
     "jul/26": {
      "closed": true,
@@ -4049,5 +4095,5 @@
    "yf_symbol": "VMM.AX"
   }
  },
- "updated_utc": "2026-12-23T02:47:15Z"
+ "updated_utc": "2026-12-24T02:52:55Z"
 }
